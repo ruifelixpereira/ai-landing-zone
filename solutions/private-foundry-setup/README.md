@@ -1,16 +1,4 @@
----
-description: This set of templates demonstrates how to set up Azure AI Agent Service with virtual network isolation, private network links, and private Azure API Management (APIM) integration to connect the agent to your secure data.
-page_type: sample
-products:
-- azure
-- azure-resource-manager
-urlFragment: network-secured-agent
-languages:
-- bicep
-- json
----
-
-# Microsoft Foundry: Network-Secured Standard Agent Setup
+# AI Foundry Application Landing Zone - Microsoft Foundry: Network-Secured Standard Agent Setup
 
 Deploy a Foundry account and project with customer-managed agent data stores, private endpoints, optional integration with an existing Azure API Management (APIM) service, Application Insights tracing, and an optional private Windows jumpbox.
 
