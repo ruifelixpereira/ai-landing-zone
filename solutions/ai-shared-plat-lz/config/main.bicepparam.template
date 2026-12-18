@@ -349,6 +349,39 @@ param aiFoundryModelsConfig = [
     aiserviceIndex: 2
   }
   {
+    name: 'gpt-6-astra'
+    publisher: 'OpenAI'
+    version: '2026-09-03'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-01-11'
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 0
+  }
+  {
+    name: 'gpt-6-astra'
+    publisher: 'OpenAI'
+    version: '2026-09-03'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-01-11'
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 1
+  }
+  {
+    name: 'gpt-6-astra'
+    publisher: 'OpenAI'
+    version: '2026-09-03'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-01-11'
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 2
+  }
+  {
     name: 'gpt-6-luna'
     publisher: 'OpenAI'
     version: '2026-09-22'
@@ -481,6 +514,39 @@ param aiFoundryModelsConfig = [
     aiserviceIndex: 2
   }
   {
+    name: 'gpt-6.2-astra'
+    publisher: 'OpenAI'
+    version: '2026-11-17'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: 'TBD' // not yet published in the retirement schedule
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 0
+  }
+  {
+    name: 'gpt-6.2-astra'
+    publisher: 'OpenAI'
+    version: '2026-11-17'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: 'TBD' // not yet published in the retirement schedule
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 1
+  }
+  {
+    name: 'gpt-6.2-astra'
+    publisher: 'OpenAI'
+    version: '2026-11-17'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: 'TBD' // not yet published in the retirement schedule
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 2
+  }
+  {
     name: 'gpt-6.2-sol'
     publisher: 'OpenAI'
     version: '2026-11-17'
@@ -542,6 +608,39 @@ param aiFoundryModelsConfig = [
     sku: 'DataZoneStandard'
     capacity: 100
     retirementDate: 'TBD' // not yet published in the retirement schedule
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 2
+  }
+  {
+    name: 'text-embedding-3-large'
+    publisher: 'OpenAI'
+    version: '1'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-02-09'
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 0
+  }
+  {
+    name: 'text-embedding-3-large'
+    publisher: 'OpenAI'
+    version: '1'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-02-09'
+    apiVersion: '2025-04-01-preview'
+    timeout: 180
+    aiserviceIndex: 1
+  }
+  {
+    name: 'text-embedding-3-large'
+    publisher: 'OpenAI'
+    version: '1'
+    sku: 'DataZoneStandard'
+    capacity: 100
+    retirementDate: '2028-02-09'
     apiVersion: '2025-04-01-preview'
     timeout: 180
     aiserviceIndex: 2
